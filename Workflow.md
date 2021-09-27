@@ -1,0 +1,23 @@
+In this page you'll find the workflow for this repo. 
+
+# Branches
+
+## Main branch & Dev Branch
+There will be two principals branch, the Main and the Dev one. The main will be the stable one ready anytime for release. The Dev one will be the one where the features are 
+implemented on. 
+
+## Features branches
+One branch per feature. A feature branch must be forked only from the dev branch.
+
+
+## Commits
+When working on a feature branch, Do small frequent commits.
+
+## Pull Requests
+A Pull Request must:
+1. Be small in terms of amounts of code modified.
+2. Have a detailed description of what the pull request resolve.
+2. Have screenshots of the changes in case of a frontend modification.
+2. Pass the CI
+3. Be reviewed and accepted by at least one colleague
+ 
