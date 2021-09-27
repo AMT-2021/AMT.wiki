@@ -1,5 +1,9 @@
 In this page you'll find the workflow for this repo. 
 
+# Issues
+TODO
+
+
 # Branches
 
 ## Main branch & Dev Branch
@@ -7,7 +11,10 @@ There will be two principals branch, the Main and the Dev one. The main will be 
 implemented on. 
 
 ## Features branches
-One branch per feature. A feature branch must be forked only from the dev branch.
+A feature branch name must have the following name structure: "*featureName*-fb" .
+
+One branch per feature. A feature branch must be forked only from the Dev branch.
+A feature branch must be deleted after it has been merged into the Dev branch.
 
 
 ## Commits
@@ -20,4 +27,11 @@ A Pull Request must:
 2. Have screenshots of the changes in case of a frontend modification.
 2. Pass the CI
 3. Be reviewed and accepted by at least one colleague
+
+# Releases
+Follow these steps when a release is to be made
+1. Rest assured that the Dev branch pass the CI
+2. Merge the Dev branch into the Main branch
+3. Do a new release of the repo in the release menu of the repo
+
  
