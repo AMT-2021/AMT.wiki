@@ -1,7 +1,3 @@
-# Technology stack
-
-***
-
 ## Maven
 We use [Apache Maven](https://maven.apache.org/) for project management;
 This includes building, packaging, linting and testing.
