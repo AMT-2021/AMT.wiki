@@ -31,7 +31,7 @@ A Pull Request must:
 # Releases
 Follow these steps when a release is to be made
 1. Be assured that the Dev branch pass the CI
-2. Merge the Dev branch into the Main branch
-3. Do a new release of the repo in the release menu of the repo
+2. Create a new release from the Dev branch
+2. If the release is approved by the scrum master, Merge crush the Dev branch into the Main
 
  
