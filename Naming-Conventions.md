@@ -1,4 +1,5 @@
-This project follow the Java style Guide from Google : https://google.github.io/styleguide/javaguide.html#s5-naming
+This project follow the Java style Guide from Google : https://google.github.io/styleguide/javaguide.html#s5-naming.
+To respect this convention, we suggest using the "google-java-format plugin" on IntelliJ.
 
 ## 5 Naming
 ### 5.1 Rules common to all identifiers
