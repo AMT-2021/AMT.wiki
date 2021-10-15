@@ -1,8 +1,7 @@
-In this page you'll find the workflow for this repo. 
+In this page you'll find the workflow for this repository. 
 
 # Issues
-TODO
-
+A new branch must be created when you work on an issue.
 
 # Branches
 
