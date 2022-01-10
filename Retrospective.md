@@ -22,3 +22,25 @@
     - utiliser plus teams pour communiquer
 - utiliser mieux issues ou iceScrum pour décomposer les tâches
     -> mettre les liens des issues sur iceScrum
+
+
+## Sprint 1
+> retrospective 22.11.2021
+
+### Ce qui a marché
+
+### À revoir
+
+## Sprint 2
+> retrospective 13.12.2021
+
+### Ce qui a marché
+
+### À revoir
+
+## Sprint 3
+> retrospective 21.12.2021
+
+### Ce qui a marché
+
+### À revoir
